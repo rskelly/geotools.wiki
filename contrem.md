@@ -1,4 +1,4 @@
-# contrem
+# Introduction
 Application for applying continuum removal using convex hulls.
 
 # Usage
