@@ -23,6 +23,5 @@ The program requires GDAL and GEOS so these must be installed first. The install
 using homebrew.
 
 ## Windows
-1) Puke and cry
-2) Goto 1
+1) Nope.
 
