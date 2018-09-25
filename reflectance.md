@@ -1,6 +1,12 @@
+# Introduction
+
 The `reflectance` app provides a means of converting a raw radiance image to a reflectance image, using convolved spectra from a downwelling radiometer. This document assumes that the irradiant spectra have been convolved using the band map for the radiant spectrometer before hand. This can be done using the [convolve](https://github.com/rskelly/contrem/wiki/convolve) tool.
 
 ![Reflectance Application](https://github.com/rskelly/contrem/blob/master/wiki/img/reflectance.png)
+
+# Usage
+
+Fill in the fields and click `run`.
 
 The fields in the application are:
 
