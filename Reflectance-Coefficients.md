@@ -61,9 +61,10 @@ The sample points are a `csv` table with the format,
 
 x | y | target
 --|---|-------
-123.4 | 5678.9 | lw2
+123.4 | 5678.9 | light
+523.4 | 4678.9 | dark
 
-where `x` and `y` are the coordinates and `target` is the name of the target being sampled.
+where `x` and `y` are the coordinates and `target` is the name of the target being sampled. The target can be `light` or `dark`.
 
 ## Processing Steps
 
