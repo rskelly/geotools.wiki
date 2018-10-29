@@ -3,6 +3,7 @@ This is the Wiki page for the HLRG tools, including:
 * [contrem](https://github.com/rskelly/contrem/wiki/contrem) -- The convex hull continuum removal tool.
 * [convolve](https://github.com/rskelly/contrem/wiki/convolve) -- The spectral convolution tool.
 * [reflectance](https://github.com/rskelly/contrem/wiki/reflectance) -- Tool for calculating reflectance from radiance images.
+* [refl_regress](https://github.com/rskelly/contrem/wiki/refl_regress)
 
 # Installation
 Install the program by doing the usual:
@@ -26,3 +27,10 @@ using homebrew.
 ## Windows
 1) Nope.
 
+# Set your PATH
+
+On Linux and OSX it will be convenient to add the bin directory for the tools to your path, like so:
+
+`export PATH=$PATH:/path/to/bin`
+
+Then you can invoke the programs just by typing their name at the prompt.
