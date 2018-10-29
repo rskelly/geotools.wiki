@@ -8,6 +8,7 @@
 4) Radiance image from the nano (a raster.)
 5) The **imu_gps.txt** file corresponding to the radiance image.
 6) The **frameIndex_*n*.txt** file corresponding to the radiance image.
+7) Sample points for sampling the raster.
 
 ## Data Formats
 
@@ -53,6 +54,16 @@ date | timestamp | *b<sub>0</sub>* ... *b<sub>n</sub>*
 where *b<sub>0</sub>* ... *b<sub>n</sub>* are the band wavelengths, one column for each.
 
 If there are extra columns in the input data, they can be copied and placed into this output manually. For example, the `label` field in the ASD table should be transferred. (The rows will be in the same order as the input.)
+
+### Sample Points
+
+The sample points are a `csv` table with the format, 
+
+x | y | target
+--|---|-------
+123.4 | 5678.9 | lw2
+
+where `x` and `y` are the coordinates and `target` is the name of the target being sampled.
 
 ## Processing Steps
 
