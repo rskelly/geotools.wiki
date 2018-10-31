@@ -12,7 +12,7 @@
 
 ## Data Formats
 
-Each tabular data source must be formatted a certain way. 
+Each tabular data source must be formatted a certain way. **The order and labelling of the columns is critical because the program expects the data to be in a certain format.**
 
 ### Irradiance Data
 
