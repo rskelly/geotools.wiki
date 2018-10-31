@@ -32,14 +32,15 @@ By whatever means, convert the ASD data into a table with at least the following
 
 label | date | timestamp | *b<sub>0</sub>* ... *b<sub>n</sub>*
 ------|------|-----------|------------------------------------
-lw2 | 2018-08-28 11:20:47.119000 | 1535480447119 | *v<sub>0</sub> ... v<sub>n</sub>*
+light | 2018-08-28 11:20:47.119000 | 1535480447119 | *v<sub>0</sub> ... v<sub>n</sub>*
+dark | 2018-08-28 11:20:47.119000 | 1535480447119 | *v<sub>0</sub> ... v<sub>n</sub>*
 
 Here, *b<sub>0</sub>* ... *b<sub>n</sub>* are the wavelengths, one column for each. The label column refers to the
 target for that row and is required to identify the target at a later step.
 
 In `convolve`, set the `Header Row` to `0`, the `First Data Column` to `3` and the `Date` and `Time` to `1` and `2`, respectively.
 
-The format will be changed after convolution. See below.
+The format will be changed after convolution. See below. Because the convolution software is not (yet) smart enough to copy over certain required columns, you must do it manually. The **label** column must be copied, in this instance.
 
 ### Convolved Output
 
@@ -54,6 +55,13 @@ date | timestamp | *b<sub>0</sub>* ... *b<sub>n</sub>*
 where *b<sub>0</sub>* ... *b<sub>n</sub>* are the band wavelengths, one column for each.
 
 If there are extra columns in the input data, they can be copied and placed into this output manually. For example, the `label` field in the ASD table should be transferred. (The rows will be in the same order as the input.)
+
+The convolved ASD data should resemble the following:
+
+label | date | timestamp | *b<sub>0</sub>* ... *b<sub>n</sub>*
+------|------|-----------|------------
+light | 2018-08-28 11:20:47.119000 | 1535480447119 | *v<sub>0</sub> ... v<sub>n</sub>*
+dark | 2018-08-28 11:20:47.119000 | 1535480447119 | *v<sub>0</sub> ... v<sub>n</sub>*
 
 ### Sample Points
 
