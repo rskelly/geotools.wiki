@@ -4,7 +4,7 @@ The convolve program runs one-dimensional Gaussian convolution kernels over a sp
 
 # Inputs
 
-![Screenshot](http://dijital.ca/files/hlrg/contrem/wiki/img/convolve.png)
+![Screenshot](http://dijital.ca/ftp/hlrg/contrem/wiki/img/convolve.png)
 
 The kernels are generated from the Band Definition file, which must be in in the format, 
 
