@@ -4,9 +4,11 @@ Application for applying continuum removal to hyperspectral imagery by applying 
 
 # Usage
 
+## GUI Mode
+
 `contrem` can be run in GUI mode by simply typing `contrem` at a command line.
 
-![contrem GUI](/wiki/img/contrem_gui.png)
+<a href="/rskelly/geotools/blob/master/wiki/img/contrem_gui.png" title="Enlarge"><img src="/rskelly/geotools/blob/master/wiki/img/contrem_gui.png" alt="Contrem GUI" width="400" /></a>
 
 `Spectral Dataset` is a raster or spreadsheet (CSV) containing spectra. Rasters contain values for individual wavelengths per-band, and spreadsheets per-column. If a spreadsheet is used, the fields below the file selector are used to filter the input.
 
@@ -16,23 +18,22 @@ Application for applying continuum removal to hyperspectral imagery by applying 
 
 `First Wavelength` and `Last Wavelength` restrict the portion of the spectrum used for analysis.
 
-The first image below shows the original spectrum with the long edge of the convex hull joining its ends.
+The first image below shows the original spectrum with the long edge of the convex hull joining its ends. The second image shows the same spectrum normalized against the edge, such that the edge is set to zero.
 
-![Spectrum convex hull](/wiki/img/contrem_orig__38_4.png)
+<a href="/rskelly/geotools/blob/master/wiki/img/contrem_orig__38_4.png" title="Enlarge"><img src="/rskelly/geotools/blob/master/wiki/img/contrem_orig__38_4.png" alt="Original Spectrum and Convex Hull" align="left" width="300" /></a>
 
-The next image shows the same spectrum normalized against the edge, such that the edge is set to zero.
-
-![Spectrum convex hull](/wiki/img/contrem_norm__38_4.png)
+<a href="/rskelly/geotools/blob/master/wiki/img/contrem_norm__38_4.png" title="Enlarge"><img src="/rskelly/geotools/blob/master/wiki/img/contrem_norm__38_4.png" alt="Normalized Spectrum" width="300" /></a>
 
 The following three images show the convex hull area and the long segment slope and y-intercept.
 
-![Convex hull area](/wiki/img/contrem_hull_area.jpg)
+<a href="/rskelly/geotools/blob/master/wiki/img/contrem_hull_area.jpg" title="Enlarge"><img src="/rskelly/geotools/blob/master/wiki/img/contrem_hull_area.jpg" alt="Area" align="left" width="200" /></a>
 
-![Convex hull area](/wiki/img/contrem_slope.jpg)
+<a href="/rskelly/geotools/blob/master/wiki/img/contrem_slope.jpg" title="Enlarge"><img src="/rskelly/geotools/blob/master/wiki/img/contrem_slope.jpg" alt="Slope" align="left" width="200" /></a>
 
-![Convex hull area](/wiki/img/contrem_yint.jpg)
+<a href="/rskelly/geotools/blob/master/wiki/img/contrem_yint.jpg" title="Enlarge"><img src="/rskelly/geotools/blob/master/wiki/img/contrem_yint.jpg" alt="Y-Intercept" width="200" /></a>
 
-## Direct
+
+## Command Line
 
 `contrem` can be run directly from the command line. Running it without arguments will yield the following:
 
