@@ -3,9 +3,12 @@ This is the Wiki page for the HLRG tools, including:
 * [contrem](https://github.com/rskelly/contrem/wiki/contrem) -- The convex hull continuum removal tool.
 * [convolve](https://github.com/rskelly/contrem/wiki/convolve) -- The spectral convolution tool.
 * [reflectance](https://github.com/rskelly/contrem/wiki/reflectance) -- Tool for calculating reflectance from radiance images.
-* [refl_regress](https://github.com/rskelly/contrem/wiki/refl_regress)
+* [refl_regress](https://github.com/rskelly/contrem/wiki/refl_regress) -- Script for calculating surface reflectance from regression coefficients.
+* [pc2grid] - Compute statistical derivatives from point clouds.
+* [pcnorm] -- Normalize point clouds.
 
 # Installation
+
 Install the program by doing the usual:
 
 ## Linux
