@@ -1,11 +1,40 @@
 # Introduction
-Application for applying continuum removal using convex hulls.
+
+Application for applying continuum removal to hyperspectral imagery by applying a convex hull to a subset of the spectrum in each cell. Properties of the hull geometry can be correlated with specific attributes of the subject, e.g., plant health.
 
 # Usage
 
+`contrem` can be run in GUI mode by simply typing `contrem` at a command line.
+
+![contrem GUI](/wiki/img/contrem_gui.png)
+
+`Spectral Dataset` is a raster or spreadsheet (CSV) containing spectra. Rasters contain values for individual wavelengths per-band, and spreadsheets per-column. If a spreadsheet is used, the fields below the file selector are used to filter the input.
+
+`Sample Points` are used to select specific cells for analysis. Generally useful only for rasters.
+
+`CR Method` determines whether a convex hull is used (which will capture peaks within the spectrum rather than only at the ends), and line, which connects the start and end point of the spectrum.
+
+`First Wavelength` and `Last Wavelength` restrict the portion of the spectrum used for analysis.
+
+The first image below shows the original spectrum with the long edge of the convex hull joining its ends.
+
+![Spectrum convex hull](/wiki/img/contrem_orig__38_4.png)
+
+The next image shows the same spectrum normalized against the edge, such that the edge is set to zero.
+
+![Spectrum convex hull](/wiki/img/contrem_norm__38_4.png)
+
+The following three images show the convex hull area and the long segment slope and y-intercept.
+
+![Convex hull area](/wiki/img/contrem_hull_area.jpg)
+
+![Convex hull area](/wiki/img/contrem_slope.jpg)
+
+![Convex hull area](/wiki/img/contrem_yint.jpg)
+
 ## Direct
 
-`contrem` can be run directly from the command line. Running it witout arguments will yield the following:
+`contrem` can be run directly from the command line. Running it without arguments will yield the following:
 
     Usage: contrem [options]
      -d A GDAL-readable data file containing spectral samples; can contain any number of bands >= 2.
@@ -25,7 +54,7 @@ Application for applying continuum removal using convex hulls.
 
 ## Batch
 
-To run batches, open a command prompt in the run folder and invoke the command,
+To run batches, open a command prompt in the run folder and invoke the command (from the scripts folder),
 
     ./run.py config.csv
     
