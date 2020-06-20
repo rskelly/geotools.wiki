@@ -13,3 +13,4 @@ The program contains a number of "computers," each of which provides one or more
 * Mean, Variance, Standard deviation.
 * Percentile, decile, quartile (individually selectable).
 * Biometrics - a set of statistics including L-Moments, Canopy Closure Fraction, Gap Fraction and other summary statistics.
+* Arc-Chord Rugosity ([DuPreez 2014](https://link.springer.com/article/10.1007/s10980-014-0118-8))
