@@ -6,6 +6,7 @@ This is the Wiki page for the HLRG tools, including:
 * [refl_regress](https://github.com/rskelly/contrem/wiki/refl_regress) -- Script for calculating surface reflectance from regression coefficients.
 * [pc2grid](https://github.com/rskelly/contrem/wiki/pc2grid) - Compute statistical derivatives from point clouds.
 * [pcnorm](https://github.com/rskelly/contrem/wiki/pcnorm) -- Normalize point clouds.
+* [voidfill](https://github.com/rskelly/contrem/wiki/voidfill) -- Fill voids in LiDAR-derived rasters, using "alpha shapes."
 
 # Installation
 
