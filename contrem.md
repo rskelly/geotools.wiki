@@ -24,7 +24,7 @@ The first image below shows the original spectrum with the long edge of the conv
 
 <a href="/rskelly/geotools/blob/master/wiki/img/contrem_norm__38_4.png" title="Enlarge"><img src="/rskelly/geotools/blob/master/wiki/img/contrem_norm__38_4.png" alt="Normalized Spectrum" width="300" /></a>
 
-The following three images show the convex hull area and the long segment slope and y-intercept.
+The following three images show the convex hull area and the long segment slope and y-intercept for each pixel in a spectral raster.
 
 <a href="/rskelly/geotools/blob/master/wiki/img/contrem_hull_area.jpg" title="Enlarge"><img src="/rskelly/geotools/blob/master/wiki/img/contrem_hull_area.jpg" alt="Area" align="left" width="200" /></a>
 
