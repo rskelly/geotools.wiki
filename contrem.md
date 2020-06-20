@@ -18,7 +18,7 @@ Application for applying continuum removal to hyperspectral imagery by applying 
 
 `First Wavelength` and `Last Wavelength` restrict the portion of the spectrum used for analysis.
 
-The first image below shows the original spectrum with the long edge of the convex hull joining its ends. The second image shows the same spectrum normalized against the edge, such that the edge is set to zero.
+The first image below shows the original spectrum with the long edge of the convex hull joining its ends. The second image shows the same spectrum normalized against the edge, such that the slope is set to zero.
 
 <a href="/rskelly/geotools/blob/master/wiki/img/contrem_orig__38_4.png" title="Enlarge"><img src="/rskelly/geotools/blob/master/wiki/img/contrem_orig__38_4.png" alt="Original Spectrum and Convex Hull" align="left" width="300" /></a>
 
