@@ -2,7 +2,7 @@
 
 This is a program that fills void pixels in rasters using one of a number of methods, including min, max, mean or median. In the near future, this will include an IDW or perhaps spline method.
 
-`voidfill`'s real motivation is that is uses a strategy akin to [alpha shapes](https://doc.cgal.org/latest/Alpha_shapes_2/index.html) to create a configurable boundary around the region of valid pixels, based on the radius of a hypothetical "disk":
+`voidfill`'s real motivation is that it uses a strategy akin to [alpha shapes](https://doc.cgal.org/latest/Alpha_shapes_2/index.html) to create a configurable boundary around the region of valid pixels, based on the radius of a hypothetical "disk":
 
 ## Operation
 
