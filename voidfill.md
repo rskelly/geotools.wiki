@@ -26,7 +26,7 @@ This is the actual mask used at 100m. The purple pixels are voids and will be fi
 
 <a href="/rskelly/geotools/blob/master/wiki/img/voidfill_mask_100m.jpg" title="Enlarge"><img src="/rskelly/geotools/blob/master/wiki/img/voidfill_mask_100m.jpg" alt="Sample Mask" width="400" /></a>
 
-After void filling, we're left with a raster like this. Notice that the interior regions are filled, but the filling only extends out to the edge of the mask.
+After void filling, we're left with a raster like this. Notice that the interior regions are filled, but the filling only extends out to the edge of the mask. The "hole" in this output is an edge-connected region that was large enough to accommodate the disk, but the channel to it has been filled. Interior regions larger than a configurable threshold are ignored. 
 
 <a href="/rskelly/geotools/blob/master/wiki/img/voidfill_filled_100m.jpg" title="Enlarge"><img src="/rskelly/geotools/blob/master/wiki/img/voidfill_filled_100m.jpg" alt="Sample Mask" width="400" /></a>
 
