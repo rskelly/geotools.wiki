@@ -29,12 +29,4 @@ The program requires GDAL and GEOS so these must be installed first. The install
 using homebrew.
 
 ## Windows
-1) Nope.
-
-# Set your PATH
-
-On Linux and OSX it will be convenient to add the bin directory for the tools to your path, like so:
-
-`export PATH=$PATH:/path/to/bin`
-
-Then you can invoke the programs just by typing their name at the prompt.
+1) Nope. (There is a Dockerfile in /docker, so that might work. It remains untested except on Linux.)
